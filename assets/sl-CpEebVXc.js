@@ -1,0 +1,2 @@
+var e={"export.map_view.permalink_osm":`na openhistoricalmap.org`,"help.attr.data":`Podatki &copy; <a href="https://openhistoricalmap.org/">OpenHistoricalMap</a> sodelavci`};export{e as default};
+//# sourceMappingURL=sl-CpEebVXc.js.map

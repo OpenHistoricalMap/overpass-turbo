@@ -1,0 +1,1 @@
+{"version":3,"file":"lb-DtBkLWzt.js","names":["lb_default","\"authors\""],"sources":["../../locales/overrides/lb.json"],"sourcesContent":["{\n    \"@metadata\": {\n        \"authors\": [\n            \"Volvox\"\n        ]\n    },\n    \"dialog.save-osm\": \"op openhistoricalmap.org späicheren\"\n}\n"],"mappings":""}

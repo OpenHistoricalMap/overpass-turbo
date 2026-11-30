@@ -1,0 +1,1 @@
+{"version":3,"file":"sl-CpEebVXc.js","names":["sl_default"],"sources":["../../locales/overrides/sl.json"],"sourcesContent":["{\n    \"export.map_view.permalink_osm\": \"na openhistoricalmap.org\",\n    \"help.attr.data\": \"Podatki &copy; <a href=\\\"https://openhistoricalmap.org/\\\">OpenHistoricalMap</a> sodelavci\"\n}\n"],"mappings":""}
