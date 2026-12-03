@@ -1,8 +1,19 @@
 {
-    "export.editors": "hent data i en OHM editor:",
-    "export.map_view.permalink_osm": "til openhistoricalmap.org",
-    "help.intro.0": "Dette er <i>Overpass Turbo</i>, et web-basert verktøy for å filtrere data fra <a href=\"https://www.openhistoricalmap.org\">OpenHistoricalMap</a>.",
-    "help.intro.1": "Med Overpass Turbo kan du utføre <a href=\"https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/Overpass\">Overpass API</a> søk og analysere de resulterende <a href=\"https://www.openhistoricalmap.org\">OpenHistoricalMap</a> dataene interaktivt i et kart.",
-    "help.attr.data": "Kartdata &copy; <a href=\"https://openhistoricalmap.org/\">OpenHistoricalMap</a>-bidragsytere",
-    "warning.incomplete.expl.1": "Dette søker returnerte ingen noder. I OHM kan bare noder inneholde koordinater, og en strekning kan derfor ikke vises uten tilhørende noder."
+	"@metadata": {
+		"authors": []
+	},
+	"load.saved_queries-osm": "Saved Queries (openhistoricalmap.org)",
+	"load.saved_queries-osm-loading": "Loading saved queries from openhistoricalmap.org...",
+	"load.saved_queries-osm-error": "An error occurred while loading saved queries from openhistoricalmap.org :(",
+	"export.raw_data": "raw OHM data",
+	"export.format_text_wiki": "<abbr title=\"For usage in the OHM wiki as a OverpassTurboExample-Template\">ohm wiki</abbr>",
+	"export.editors": "hent data i en OHM editor:",
+	"export.map_view.permalink_osm": "til openhistoricalmap.org",
+	"help.intro.0": "Dette er <i>Overpass Turbo</i>, et web-basert verktøy for å filtrere data fra <a href=\"https://www.openhistoricalmap.org\">OpenHistoricalMap</a>.",
+	"help.intro.1": "Med Overpass Turbo kan du utføre <a href=\"https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/Overpass\">Overpass API</a> søk og analysere de resulterende <a href=\"https://www.openhistoricalmap.org\">OpenHistoricalMap</a> dataene interaktivt i et kart.",
+	"help.queries.expl": "Overpass API allows to query for OHM data by your own search criteria. For this purpose, it has a specifically crafted <a href=\"https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL\">query language</a>.",
+	"help.attr.data": "Kartdata &copy; <a href=\"https://openhistoricalmap.org/\">OpenHistoricalMap</a>-bidragsytere",
+	"help.attr.tiles": "Map tiles &copy; <a href=\"https://openhistoricalmap.org/\">OpenHistoricalMap</a> contributors",
+	"dialog.save-osm": "save on openhistoricalmap.org",
+	"warning.incomplete.expl.1": "Dette søker returnerte ingen noder. I OHM kan bare noder inneholde koordinater, og en strekning kan derfor ikke vises uten tilhørende noder."
 }
