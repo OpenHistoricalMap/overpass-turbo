@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Inabat Allanova"
+		]
+	},
+	"load.saved_queries-osm": "Saqlanǵan sorawlar (openhistoricalmap.org)",
+	"load.saved_queries-osm-loading": "Openhistoricalmap.org saytınan saqlanǵan sorawlar júklenbekte...",
+	"load.saved_queries-osm-error": "Openhistoricalmap.org saytınan saqlanǵan sorawlardı júklewde qátelik júz berdi:(",
+	"export.raw_data": "shala OHM maǵlıwmatları",
+	"export.format_text_wiki": "<abbr title=\"For usage in the OHM wiki as a OverpassTurboExample-Template\">ohm wiki</abbr>",
+	"export.editors": "Maǵlıwmatlardı OHM redaktorına júklew:",
+	"export.map_view.permalink_osm": "openhistoricalmap.org saytına",
+	"help.intro.0": "Bul <i>overpass turbo</i>, <a href=\"https://www.openhistoricalmap.org\">OpenHistoricalMap</a> ushın web tiykarında maǵlıwmatlardı filtrlew quralı.",
+	"help.intro.1": "Overpass turbo járdeminde <a href=\"https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/Overpass\">Overpass API</a> sorawların iske túsiriw hám payda bolǵan OHM maǵlıwmatların kartada interaktiv tárizde analizlew múmkin.",
+	"help.queries.expl": "Overpass API ózińizdiń izlew kriteriyalarıńız boyınsha OHM maǵlıwmatlarına soraw beriw imkaniyatın beredi. Bunıń ushın ol arnawlı islengen <a href=\"https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL\">sorawlar tiline</a> iye.",
+	"help.attr.data": "Maǵlıwmatlar &nusqası; <a href=\"https://openhistoricalmap.org/\">OpenHistoricalMap</a> úles qosıwshıları",
+	"help.attr.tiles": "Karta plitkaları &nusqası; <a href=\"https://openhistoricalmap.org/\">OpenHistoricalMap</a> úles qosıwshıları",
+	"dialog.save-osm": "openhistoricalmap.org saytında saqlaw",
+	"warning.incomplete.expl.1": "Bul soraw birde-bir túyin qaytarmadı. OHM da tek túyinler koordinatalardı óz ishine aladı. Máselen, joldı túyinlersiz kórsetiw múmkin emes."
+}
